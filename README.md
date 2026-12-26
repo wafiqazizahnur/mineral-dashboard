@@ -2,11 +2,42 @@
 
 Dashboard web tentang lima mineral yang dipakai untuk baterai, kabel, dan magnet: nikel, litium, kobalt, tembaga, dan tanah jarang.
 
-Link dashboard: ISI_LINK_VERCEL_DI_SINI
+Link dashboard: https://mineral-dashboard.vercel.app/
 
-![Tampilan dashboard](screenshots/desktop.png)
+## Tampilan Dashboard
 
-## Tujuan
+Desktop:
+![Dashboard desktop bagian atas](screenshots/Laptop_01.png)
+![Dashboard desktop bagian bawah](screenshots/Laptop_02.png)
+
+Smartphone:
+<p>
+  <img src="screenshots/Smartphone_01.jpeg" width="19%" alt="Halaman awal di smartphone">
+  <img src="screenshots/Smartphone_02.jpeg" width="19%" alt="Detail harga nikel">
+  <img src="screenshots/Smartphone_03.jpeg" width="19%" alt="Detail radar">
+  <img src="screenshots/Smartphone_04.jpeg" width="19%" alt="Detail porsi negara">
+  <img src="screenshots/Smartphone_05.jpeg" width="19%" alt="Detail negara penghasil">
+</p>
+
+## TujuanLink dashboard: https://mineral-dashboard.vercel.app/
+
+## Tampilan Dashboard
+
+Desktop:
+
+![Dashboard desktop bagian atas](screenshots/Laptop_01.png)
+
+![Dashboard desktop bagian bawah](screenshots/Laptop_02.png)
+
+Smartphone:
+
+<p>
+  <img src="screenshots/Smartphone_01.jpeg" width="19%" alt="Halaman awal di smartphone">
+  <img src="screenshots/Smartphone_02.jpeg" width="19%" alt="Detail harga nikel">
+  <img src="screenshots/Smartphone_03.jpeg" width="19%" alt="Detail radar">
+  <img src="screenshots/Smartphone_04.jpeg" width="19%" alt="Detail porsi negara">
+  <img src="screenshots/Smartphone_05.jpeg" width="19%" alt="Detail negara penghasil">
+</p>
 
 Dashboard ini menunjukkan negara mana yang paling banyak menghasilkan tiap mineral pada 2024, berapa porsinya dalam produksi dunia, dan bagaimana harganya berubah dari 2021 sampai 2024.
 
