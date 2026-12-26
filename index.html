@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Produksi dan Harga Mineral Penting Dunia</title>
+    <meta
+      name="description"
+      content="Dashboard interaktif produksi 2024 dan harga 2021–2024 untuk nikel, litium, kobalt, tembaga, dan tanah jarang."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231f5fe0'/><text x='16' y='22' font-family='Arial' font-size='15' font-weight='700' text-anchor='middle' fill='white'>Ni</text></svg>"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="tata">
+      <aside class="panel samping">
+        <p class="redup" id="label-pilih">Pilih mineral</p>
+        <div id="pilih-mineral" class="menu" role="group" aria-labelledby="label-pilih"></div>
+        <div class="tentang">
+          <h2 id="tentang-judul"></h2>
+          <p class="redup" id="tentang-isi"></p>
+        </div>
+      </aside>
+
+      <main>
+        <h1>Produksi dan Harga Mineral Penting Dunia</h1>
+        <p class="redup pengantar">
+          Lima mineral untuk baterai, kabel, dan magnet. Pilih satu untuk melihat datanya.
+        </p>
+
+        <dl id="kartu" class="panel kartu" aria-live="polite"></dl>
+
+        <div class="grid">
+          <section class="panel lebar">
+            <h2 id="judul-line"></h2>
+            <p class="redup sub" id="sub-line"></p>
+            <div class="kanvas k-line"><canvas id="c-line" role="img"></canvas></div>
+          </section>
+
+          <section class="panel sempit">
+            <h2>Perbandingan Negara di Lima Mineral</h2>
+            <p class="redup sub">
+              Makin jauh titik dari tengah, makin besar bagian negara itu dalam produksi dunia.
+            </p>
+            <div id="pilih-negara" class="negara"></div>
+            <div class="kanvas k-radar"><canvas id="c-radar" role="img"></canvas></div>
+          </section>
+
+          <section class="panel lebar">
+            <h2 id="judul-bar"></h2>
+            <p class="redup sub" id="sub-bar"></p>
+            <div class="kanvas k-bar"><canvas id="c-bar" role="img"></canvas></div>
+          </section>
+
+          <section class="panel sempit">
+            <h2 id="judul-pie"></h2>
+            <p class="redup sub" id="sub-pie"></p>
+            <div class="pie">
+              <div class="kanvas k-pie"><canvas id="c-pie" role="img"></canvas></div>
+              <ul id="legenda-pie" class="legenda"></ul>
+            </div>
+          </section>
+        </div>
+
+        <p class="redup sumber">
+          Sumber:
+          <a href="https://doi.org/10.5066/P1WKQ63T"
+            >U.S. Geological Survey, Mineral Commodity Summaries 2026</a
+          >. Produksi 2024, sebagian berupa estimasi.
+        </p>
+      </main>
+    </div>
+
+    <div id="detail" class="detail" role="dialog" aria-labelledby="detail-judul" tabindex="-1" hidden></div>
+
+    <noscript>Dashboard ini memerlukan JavaScript.</noscript>
+    <script src="vendor/chart.umd.js"></script>
+    <script src="data/minerals.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
